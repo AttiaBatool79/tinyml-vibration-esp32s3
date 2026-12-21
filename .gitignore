@@ -6,3 +6,6 @@ managed_components/
 sdkconfig.old
 .vscode/
 data/*.csv
+firmware/sdkconfig
+firmware/dependencies.lock
+.codex/

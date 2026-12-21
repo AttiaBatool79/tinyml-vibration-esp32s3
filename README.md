@@ -14,6 +14,8 @@ On-device machine health monitor: classifies vibration as **Normal**, **Imbalanc
 - `data/`: datasets (CSV)
 - `models/`: trained and quantized models
 - `firmware/`: ESP-IDF firmware
+## Sample signals (simulated)
+![Sample signals](docs/sample_signals.png)
 
 ## Status
 Work in progress.
